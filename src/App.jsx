@@ -18,7 +18,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/drivers" element={<Drivers />} />
           <Route path="/drivers/:driverId" element={<DriverDetail />} />
-          <Route path="/constructors" element={<Constructors />} />
+          <Route path="/Constructors" element={<Constructors />} />
           <Route
             path="/constructors/:constructorId"
             element={<ConstructorDetail />}

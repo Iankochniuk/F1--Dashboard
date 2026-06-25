@@ -28,7 +28,7 @@ function Navbar() {
           <NavLink to="/drivers" className={navLinkClass}>
             Pilotos
           </NavLink>
-          <NavLink to="/constructors" className={navLinkClass}>
+          <NavLink to="/Constructors" className={navLinkClass}>
             Constructores
           </NavLink>
         </nav>

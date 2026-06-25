@@ -13,7 +13,7 @@ function Home() {
       title: "Constructores",
       description:
         "Explorá la tabla de escuderías con puntos, victorias y el detalle de cada constructor.",
-      path: "/constructors",
+      path: "/Constructors",
       button: "Ver constructores",
     },
     {
